@@ -9,3 +9,4 @@ The first few files deal with Math module to perform some basic calculations lik
 4. Input - Input function to read inputs provided by the user. When reading the Integer values from console eval function is used. example: eval(input()).
 5. use modf function to calculate even or odd number entered by the user. 
 6. calculate hypotenuos of a triangle based on two sides provided by the user. Hypotenues is sqrt of a2+b2.
+7. a Simple used of function using list to verify the even numbers in the list and calculate the square root of those numbers which are even.
