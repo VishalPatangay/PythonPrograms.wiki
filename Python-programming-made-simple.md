@@ -10,3 +10,4 @@ The first few files deal with Math module to perform some basic calculations lik
 5. use modf function to calculate even or odd number entered by the user. 
 6. calculate hypotenuos of a triangle based on two sides provided by the user. Hypotenues is sqrt of a2+b2.
 7. a Simple used of function using list to verify the even numbers in the list and calculate the square root of those numbers which are even.
+8. Manipulating lists using simple append function to append values at the end of the list and to display. Also to delete an element based on the index of the list using remove.
